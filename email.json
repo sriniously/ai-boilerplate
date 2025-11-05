@@ -1,0 +1,4 @@
+{
+  "$schema": "https://react.email/json/schema.json",
+  "dir": "./emails"
+}
